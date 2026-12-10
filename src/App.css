@@ -1,0 +1,118 @@
+.navbar {
+  background: #172554;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #38bdf8;
+}
+
+.page {
+  min-height: 65vh;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.page h1 {
+  color: #172554;
+  font-size: 36px;
+}
+
+.page p {
+  color: #475569;
+  line-height: 1.7;
+}
+
+.counter-box,
+.info-box {
+  background: white;
+  max-width: 550px;
+  margin: 30px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.counter-box button,
+.contact-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  margin: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.info-box ul {
+  text-align: left;
+  line-height: 2;
+}
+
+.contact-form {
+  max-width: 450px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 14px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.contact-form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+footer {
+  background: #172554;
+  color: white;
+  text-align: center;
+  padding: 18px;
+}
+
+footer p {
+  color: white;
+}
+
+@media (max-width: 600px) {
+  .navbar {
+    flex-direction: column;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .page h1 {
+    font-size: 28px;
+  }
+}
